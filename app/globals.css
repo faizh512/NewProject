@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 217.2 32.4% 17.3%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.4% 17.3%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.4% 17.3%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.4% 17.3%;
+    --input: 217.2 32.4% 17.3%;
+    --ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background-color: rgba(30, 41, 59, 0.4); /* slate-800 with transparency */
+    border: 1px solid rgba(71, 85, 105, 0.5); /* slate-600 with transparency */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* For Safari */
+  }
+}
+
+/* Custom text colors for gradients/glows */
+.electric {
+  color: #0ea5e9; /* Tailwind cyan-500 */
+}
+
+.neon {
+  color: #a3e635; /* Tailwind lime-400 */
+}
+
+.matrix {
+  color: #10b981; /* Tailwind emerald-500 */
+}
+
+.cyber {
+  color: #a855f7; /* Tailwind purple-500 */
+}
+
+/* Keyframes for glow effect */
+@keyframes glow {
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(14, 165, 233, 0.5), 0 0 10px rgba(14, 165, 233, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.8), 0 0 25px rgba(14, 165, 233, 0.6);
+  }
+}
+
+.animate-glow {
+  animation: glow 2s infinite alternate;
+}
